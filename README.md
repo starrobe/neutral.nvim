@@ -20,7 +20,7 @@ Using Neovim's built-in `vim.pack`:
 
 ```lua
 vim.pack.add({
-  "https://github.com/starrobe/neutral",
+  "https://github.com/starrobe/neutral.nvim",
 })
 
 vim.cmd.colorscheme("neutral")
@@ -30,7 +30,7 @@ Using lazy.nvim:
 
 ```lua
 {
-  "starrobe/neutral",
+  "starrobe/neutral.nvim",
   priority = 1000,
   config = function()
     vim.cmd.colorscheme("neutral")
